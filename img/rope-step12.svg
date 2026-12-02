@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="67.00" y1="317.00" x2="893.00" y2="317.00" stroke="#cfd5dc" stroke-width="1.2"/>
+<line x1="130.00" y1="310.00" x2="130.00" y2="324.00" stroke="#111111" stroke-width="2.4"/>
+<text x="130.00" y="341.00" text-anchor="middle" font-family="DejaVu Sans" font-size="12.5" fill="#7b8490">marker x = 0</text>
+<line x1="830.00" y1="310.00" x2="830.00" y2="324.00" stroke="#111111" stroke-width="2.4"/>
+<text x="830.00" y="341.00" text-anchor="middle" font-family="DejaVu Sans" font-size="12.5" fill="#7b8490">marker x = 100</text>
+<text x="893.00" y="308.00" text-anchor="end" font-family="DejaVu Sans" font-size="12" fill="#7b8490">edge y = 0</text>
+<line x1="254.24" y1="247.56" x2="636.32" y2="247.56" stroke="#2f5d8a" stroke-width="2.2" stroke-linecap="round"/>
+<text x="445.28" y="236.56" text-anchor="middle" font-family="DejaVu Sans" font-size="15" fill="#2f5d8a">54.5835</text>
+<circle cx="130.00" cy="177.00" r="6.5" fill="#ffffff" stroke="#7b8490" stroke-width="1.5"/>
+<text x="130.00" y="199.00" text-anchor="middle" font-family="DejaVu Sans" font-size="12" fill="#7b8490">start 0, 20</text>
+<circle cx="690.00" cy="177.00" r="6.5" fill="#ffffff" stroke="#7b8490" stroke-width="1.5"/>
+<text x="690.00" y="199.00" text-anchor="middle" font-family="DejaVu Sans" font-size="12" fill="#7b8490">start 80, 20</text>
+<circle cx="254.24" cy="247.56" r="7.5" fill="#111111"/>
+<text x="254.24" y="271.56" text-anchor="middle" font-family="DejaVu Sans" font-size="13" fill="#111111">17.7484, 9.9196</text>
+<circle cx="636.32" cy="247.56" r="7.5" fill="#111111"/>
+<text x="636.32" y="271.56" text-anchor="middle" font-family="DejaVu Sans" font-size="13" fill="#111111">72.3320, 9.9196</text>
+<text x="60" y="44" font-family="DejaVu Sans" font-size="19" fill="#111111">Step 12 — after twelve manual ticks</text>
+<text x="60" y="454" font-family="DejaVu Sans" font-size="12.5" fill="#7b8490">Solid dots: measured positions at step 12.  Hollow circles: starting positions.  The rope is still not taut.</text>
+<text x="60" y="474" font-family="DejaVu Sans" font-size="12.5" fill="#7b8490">Left start 0, 20; right start 80, 20.  Markers on x = 0 and x = 100; edge at y = 0.</text>
+</svg>
